@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Application Kernel for Containers",
+    "nameWithOwner": "google/gvisor",
+    "stargazerCount": 18149,
+    "updatedAt": "2026-04-22T20:13:05Z",
+    "url": "https://github.com/google/gvisor"
+  },
+  "issues": [
+    {
+      "number": 12917,
+      "title": "gvisor/kvm crash on Arm64",
+      "url": "https://github.com/google/gvisor/issues/12917"
+    },
+    {
+      "number": 12916,
+      "title": "Compilation incompatibility with Go 1.26: other declaration of `WaitReasonSelect`, `WaitReasonChanReceive`, and `WaitReasonSemacquire`",
+      "url": "https://github.com/google/gvisor/issues/12916"
+    },
+    {
+      "number": 12877,
+      "title": "nvproxy: Support NVIDIA (GH200/GB200) GPUs \u2014 missing UVM ioctls and broken ATS initialization",
+      "url": "https://github.com/google/gvisor/issues/12877"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 12992,
+      "title": "gofer: don't cache directory inodes in inodeByKey on restore",
+      "url": "https://github.com/google/gvisor/pull/12992"
+    },
+    {
+      "number": 12991,
+      "title": "arch/x86: allow partial PTRACE_GETREGSET NT_PRSTATUS reads",
+      "url": "https://github.com/google/gvisor/pull/12991"
+    },
+    {
+      "number": 12990,
+      "title": "gofer: don't cache directory inodes in inodeByKey on restore",
+      "url": "https://github.com/google/gvisor/pull/12990"
+    }
+  ]
+}
